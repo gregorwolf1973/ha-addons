@@ -144,6 +144,12 @@
       "path": "tuer_oeffner",
       "slug": "tuer_oeffner",
       "aktiv": true
+    },
+    {
+      "repo": "zombi3d-addon",
+      "path": "zombi3d",
+      "slug": "zombi3d",
+      "aktiv": true
     }
   ]
 }
