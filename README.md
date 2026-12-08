@@ -48,6 +48,7 @@ a new add-on). Back up the add-on's data first.
 | Seafile | Self-hosted file sync and sharing — Seafile server with built-in MariaDB | 0.2.12 | amd64, aarch64 | [seafile-hassio-addon](https://github.com/gregorwolf1973/seafile-hassio-addon) |
 | SnappyMail | Simple, modern & fast web-based email client. Supports multiple accounts including Gmail. | 1.5.0 | aarch64, amd64, armv7 | [snappymail-addon](https://github.com/gregorwolf1973/snappymail-addon) |
 | Türöffner | Haustür per Handy öffnen – eigene Zugänge für Freunde mit Passwort, 2FA (Pflicht oder freiwillig) und Passkey, Freigabe durch dich. Für die Familie zusätzlich Warmwasser aufheizen, Staubsauger steuern, Livebild der Kamera, Pollenflug, Standorte der Familie, Hausdienst-Plan mit Anruf am Morgen und Gäste-WLAN per QR-Code | 0.17.0 | aarch64, amd64 | [tuer-oeffner-addon](https://github.com/gregorwolf1973/tuer-oeffner-addon) |
+| Zombi3D | Cooperative 3D zombie survival and combat game in the browser (up to 10 players), self-hosted game server | 0.99.37 | aarch64, amd64 | [zombi3d-addon](https://github.com/gregorwolf1973/zombi3d-addon) |
 <!-- ADDONS:END -->
 
 More add-ons will be added to this store step by step.
