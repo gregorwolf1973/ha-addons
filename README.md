@@ -39,7 +39,7 @@ a new add-on). Back up the add-on's data first.
 | German TV Panel | Free German TV channels (ARD, ZDF, Arte, ...) as a sidebar panel in Home Assistant. | 1.0.7 | aarch64, amd64, armv7 | [ha-addon-german-tv](https://github.com/gregorwolf1973/ha-addon-german-tv) |
 | HA Guardian | Brute-force protection for Home Assistant – monitors logs and auto-bans attacking IPs via ip_bans.yaml (application layer) with optional network-level blocking | 1.30.1 | amd64, aarch64, armv7, armhf, i386 | [ha-guardian](https://github.com/gregorwolf1973/ha-guardian) |
 | Hardware Monitor | Live overview of hardware resources: CPU, RAM, disks, network and top processes | 2.7.1 | aarch64, amd64, armv7 | [hardware-monitor-addon](https://github.com/gregorwolf1973/hardware-monitor-addon) |
-| DokuWiki | DokuWiki running as a Home Assistant Add-on | 1.0.7 | aarch64, amd64 | [Hassioadon_Dokuwiki](https://github.com/gregorwolf1973/Hassioadon_Dokuwiki) |
+| DokuWiki | DokuWiki running as a Home Assistant Add-on | 1.0.8 | aarch64, amd64 | [Hassioadon_Dokuwiki](https://github.com/gregorwolf1973/Hassioadon_Dokuwiki) |
 | Heimdall | Heimdall Application Dashboard for Home Assistant | 2.8.1 | aarch64, amd64 | [Hassio_Heimdall](https://github.com/gregorwolf1973/Hassio_Heimdall) |
 | LibrePhotos | Experimental – for photo management please use the Fotoarchiv add-on instead (same store) | 0.14 | amd64, aarch64 | [LibrePhotos-HASSIO-Addon](https://github.com/gregorwolf1973/LibrePhotos-HASSIO-Addon) |
 | OnionShare | Share & receive files, host websites and chat anonymously via Tor | 0.1.4 | aarch64, amd64 | [onionshare-addon](https://github.com/gregorwolf1973/onionshare-addon) |
