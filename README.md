@@ -31,7 +31,7 @@ a new add-on). Back up the add-on's data first.
 | Cloudflare Route Manager | Manage Cloudflare DNS records and tunnel routes from Home Assistant; adds Cloudflare IPs to trusted_proxies automatically | 1.0.6 | aarch64, amd64, armv7 | [cloudflare-routes-addon](https://github.com/gregorwolf1973/cloudflare-routes-addon) |
 | CrowdSec Cloudflare Bouncer | Enforces CrowdSec decisions at Cloudflare (Workers + KV) - blocks attackers at the Cloudflare edge, even behind a tunnel | 0.1.5 | aarch64, amd64, armv7 | [crowdsec-cloudflare-bouncer-addon](https://github.com/gregorwolf1973/crowdsec-cloudflare-bouncer-addon) |
 | CrowdSec Dashboard | Web UI to view and manage CrowdSec bans and alerts | 1.4.4 | aarch64, amd64, armv7 | [crowdsec-dashboard-addon](https://github.com/gregorwolf1973/crowdsec-dashboard-addon) |
-| Simple NAS | Simple NAS with Samba shares and web GUI for drive management | 3.24.0 | aarch64, amd64, armv7 | [EasyNas-HASSIO-Addon](https://github.com/gregorwolf1973/EasyNas-HASSIO-Addon) |
+| Simple NAS | Simple NAS with Samba shares and web GUI for drive management | 3.24.1 | aarch64, amd64, armv7 | [EasyNas-HASSIO-Addon](https://github.com/gregorwolf1973/EasyNas-HASSIO-Addon) |
 | Fotoarchiv | Photo and video library: timeline, world map, face recognition, plain-language search, in-file editing | 0.66.2 | aarch64, amd64 | [fotoarchiv-addon](https://github.com/gregorwolf1973/fotoarchiv-addon) |
 | FritzBox & HA Metrics Exporter | Pushes FritzBox (TR-064) and Home Assistant metrics to InfluxDB 1.x | 0.3.3 | aarch64, amd64, armv7 | [fritz-network-addon](https://github.com/gregorwolf1973/fritz-network-addon) |
 | FritzBox Network | Network topology visualizer for FritzBox - all network devices as an interactive force graph | 1.0.22 | aarch64, amd64, armv7 | [fritz-network-addon](https://github.com/gregorwolf1973/fritz-network-addon) |
@@ -39,7 +39,7 @@ a new add-on). Back up the add-on's data first.
 | German TV Panel | Free German TV channels (ARD, ZDF, Arte, ...) as a sidebar panel in Home Assistant. | 1.0.7 | aarch64, amd64, armv7 | [ha-addon-german-tv](https://github.com/gregorwolf1973/ha-addon-german-tv) |
 | HA Guardian | Brute-force protection for Home Assistant – monitors logs and auto-bans attacking IPs via ip_bans.yaml (application layer) with optional network-level blocking | 1.30.1 | amd64, aarch64, armv7, armhf, i386 | [ha-guardian](https://github.com/gregorwolf1973/ha-guardian) |
 | Hardware Monitor | Live overview of hardware resources: CPU, RAM, disks, network and top processes | 2.7.1 | aarch64, amd64, armv7 | [hardware-monitor-addon](https://github.com/gregorwolf1973/hardware-monitor-addon) |
-| DokuWiki | DokuWiki running as a Home Assistant Add-on | 1.0.8 | aarch64, amd64 | [Hassioadon_Dokuwiki](https://github.com/gregorwolf1973/Hassioadon_Dokuwiki) |
+| DokuWiki | DokuWiki running as a Home Assistant Add-on | 1.0.9 | aarch64, amd64 | [Hassioadon_Dokuwiki](https://github.com/gregorwolf1973/Hassioadon_Dokuwiki) |
 | Heimdall | Heimdall Application Dashboard for Home Assistant | 2.8.1 | aarch64, amd64 | [Hassio_Heimdall](https://github.com/gregorwolf1973/Hassio_Heimdall) |
 | LibrePhotos | Experimental – for photo management please use the Fotoarchiv add-on instead (same store) | 0.14 | amd64, aarch64 | [LibrePhotos-HASSIO-Addon](https://github.com/gregorwolf1973/LibrePhotos-HASSIO-Addon) |
 | OnionShare | Share & receive files, host websites and chat anonymously via Tor | 0.1.4 | aarch64, amd64 | [onionshare-addon](https://github.com/gregorwolf1973/onionshare-addon) |
