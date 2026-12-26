@@ -5,12 +5,14 @@ Nur Standardbibliothek. Anonym (GitHub raw/API, GHCR). Idempotent.
 Ein Add-on wird nur übernommen, wenn das Image der Version in GHCR für
 alle in `arch` gelisteten Architekturen existiert.
 """
+import http.client as http_client
 import json
 import os
 import re
 import shutil
 import sys
 import tempfile
+import time
 import urllib.error
 import urllib.request
 
@@ -27,18 +29,33 @@ MANIFEST_ACCEPT = ", ".join([
 ])
 
 
+# Pausen vor den Wiederholungen: GitHub antwortet gelegentlich kurz mit
+# "503 Backend.max_conn reached"
+RETRY_DELAYS = (2, 5, 10, 20)
+
+
 def http(url, method="GET", headers=None):
-    """Gibt (Status, Bytes) zurück; 404 -> (404, b'')."""
+    """Gibt (Status, Bytes) zurück; 404 -> (404, b''). Störungen (429, 5xx,
+    Netzfehler) werden wiederholt, erst danach gibt es einen Fehler."""
     h = {"User-Agent": "ha-addons-sync"}
     h.update(headers or {})
     req = urllib.request.Request(url, method=method, headers=h)
-    try:
-        with urllib.request.urlopen(req, timeout=60) as r:
-            return r.status, r.read()
-    except urllib.error.HTTPError as e:
-        if e.code in (404, 401, 403):
-            return e.code, b""
-        raise
+    for delay in RETRY_DELAYS + (None,):
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                return r.status, r.read()
+        except urllib.error.HTTPError as e:
+            if e.code in (404, 401, 403):
+                return e.code, b""
+            if delay is None or (e.code != 429 and e.code < 500):
+                raise
+            reason = "HTTP %d" % e.code
+        except (OSError, http_client.HTTPException) as e:  # URLError, Zeitüberschreitung, Abbruch
+            if delay is None:
+                raise
+            reason = str(e)
+        print("retry in %d s: %s (%s)" % (delay, url, reason))
+        time.sleep(delay)
 
 
 def top_level(text, key):
@@ -122,12 +139,13 @@ def table(addons):
 def main():
     with open(os.path.join(ROOT, "addons.json")) as fh:
         addons = json.load(fh)["addons"]
-    warnings = 0
+    warnings = done = 0
     for a in addons:
         if not a.get("aktiv"):
             continue
         slug = a["slug"]
         tmp = tempfile.mkdtemp(prefix="sync-")
+        writing = False
         try:
             cfg = fetch_addon(a, tmp)
             if not cfg:
@@ -156,9 +174,16 @@ def main():
             if os.path.exists(os.path.join(target, "meta.json")):
                 with open(os.path.join(target, "meta.json")) as fh:
                     old = json.load(fh).get("version")
+            writing = True
             shutil.rmtree(target, ignore_errors=True)
             shutil.copytree(tmp, target)
             print("OK   %s %s%s" % (slug, version, "" if old == version else " (was %s)" % old))
+            done += 1
+        except (OSError, http_client.HTTPException) as e:  # nur dieses Add-on auslassen, der nächste Lauf holt es nach
+            if writing:  # halb geschriebener Ordner: nicht einchecken
+                raise
+            print("::warning::%s: %s, keeping old version" % (slug, e))
+            warnings += 1
         finally:
             shutil.rmtree(tmp, ignore_errors=True)
 
@@ -171,7 +196,7 @@ def main():
     if new != text:
         with open(path, "w") as fh:
             fh.write(new)
-    return 0
+    return 0 if done else 1  # rot nur, wenn gar nichts ging
 
 
 if __name__ == "__main__":
