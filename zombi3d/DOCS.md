@@ -71,6 +71,10 @@ Niedrige Möbel (bis 0,8 m: Betten, Couchtische, Fernsehschränke …) überwind
 WASD gehen, Shift halten = rennen, CapsLock = Dauerrennen, V = Kamera wechseln (Third-Person / Ego), Esc = Menü (Kamera, Grafik, Kamera-Abstand, Lautstärke).
 Linke Maustaste (gehalten) = Schlag bzw. Feuer, rechte Maustaste (gehalten) = Zielen (kein Rennen beim Zielen), R = Nachladen, F = Schlag (auch mit Waffe), 1/2/3 oder Mausrad = Faust / Waffenplatz 1 / Waffenplatz 2, Strg + Mausrad = Kamera-Zoom (Third-Person; auch im Menü), E = Waffenkiste öffnen, E halten = Mitspieler wiederbeleben (bis 2 m, 4 s; geht nur mit einem großen Medikit, das dabei verbraucht wird). Maus vorher per Klick fangen.
 
+**Gefechtsausbildung:** Kurs wechseln oder zurück ins Spiel: im Fenster des Ausbilders (Taste E an der Tafel) oder im Esc-Menü über „Kurs wechseln“ und „Ausbildung verlassen“. Eine laufende Übung bricht „Übung beenden“ im Esc-Menü ab.
+
+**G95:** Rechte Maustaste zielt durch das Rotpunktvisier. Mausrad hoch schaltet beim Zielen auf das 4-fache Zielfernrohr darunter, Mausrad runter zurück (Tablet: Knopf 🔭).
+
 **Im Gefecht:** Das G28 schießt Einzelfeuer: ein Druck, ein Schuss, für den nächsten loslassen und neu drücken. Taste 7 (oder die Zahl der Waffe noch einmal, am Handy der Knopf „GP-30“) schaltet bei der AK mit Granatwerfer zwischen Gewehr und Granatwerfer um. Beim Zielen stellt das Mausrad die Entfernung ein. Am Turm von Leopard, Marder und Puma wählt Taste 1 die Kanone und Taste 2 das Maschinengewehr. Taste 6 ruft zu Fuß den Nachschub und im Kampffahrzeug einen Munitions-Lkw.
 
 **Reichweiten:** Pistole 60 m, Gewehr 150 m, Schrotflinte 30 m. Voller Schaden bis 28,75 / 51,75 / 20 m, dahinter sinkt er bis zur Grenze auf die Hälfte. Weit entfernte Ziele nur im Stehen und mit Zielen. Bots schießen höchstens bis zum Beginn des Abfalls.
@@ -128,7 +132,10 @@ Zombiebisse können Spieler und Bots anstecken. Einstellbar je Level in der Verw
 
 ## Am Boden und Neustart (ab 0.26.0)
 
-- Wer am Boden liegt, kann mit einem großen Medikit wiederbelebt werden und behält alles. Nach 60 s (liegen alle, auch allein: nach 10 s) fragt das Spiel: **Im Safehouse neu starten** (Taste N) oder **Warten** (Taste W). Wer wartet, behält unten den Knopf; es gibt keinen Zwangs-Neustart. Bots, abwesende Spieler (die Frage bleibt unbeantwortet, siehe „Abwesend nach“) und getrennte Verbindungen starten von selbst neu; wer liegend das Spiel verlässt, zählt ebenfalls als Neustart.
+- Wer am Boden liegt, kann mit einem großen Medikit wiederbelebt werden und behält alles. Der Knopf **Im Safehouse neu versuchen** (Taste N) steht sofort da, solange man liegt (Klick und Taste zählen erst nach einer Sekunde, weil man oft mitten im Schießen fällt). Wer ihn nicht drückt, wartet ohne Frist auf Hilfe; es gibt keinen Zwangs-Neustart. Im Gefecht ist die Stellung erst verloren, wenn eine Minute lang niemand der Bundeswehr mehr steht, auch kein Bot; die Restzeit steht dann im Bild. Bots, abwesende Spieler und getrennte Verbindungen starten von selbst neu; wer liegend das Spiel verlässt, zählt ebenfalls als Neustart.
+- **Sanitäter rufen (Gefecht, ab 0.99.419):** Taste 6 oder der Knopf „Sanitäter rufen“, solange man liegt. Er kommt zu Fuß in etwa 30 Sekunden und richtet dich mit halber Gesundheit auf. Einmal pro Auftrag, im Endkampf und ohne Aufträge nach 5 Minuten wieder. Er kann unterwegs getroffen werden.
+- **Mitspieler auf der Karte (ab 0.99.420):** Jeder Mitspieler hat eine eigene Farbe, auf der Karte und am Namensschild. Ein Ring zeigt, wer gerade spricht. Außerhalb des Ausschnitts steht am Rand Name und Entfernung. Bots sind kleine blasse Punkte.
+- **Bild wackelt beim Laufen (ab 0.99.420):** In den Einstellungen Aus, Leicht (Vorgabe) oder Normal.
 - Im Safehouse wacht man **nur mit einem Messer** auf. Alles Getragene (Waffen samt Magazin, Munition, Inventar, Rucksack, Lampe, Funkgerät, Schalldämpfer, Autoschlüssel) bleibt als Bündel liegen, wo man gefallen ist; eigene Bündel stehen orange in der Eckkarte. **E** (Handy: Knopf E) holt es zurück, auch bei fremden; was nicht passt, bleibt liegen. Bündel verschwinden erst mit dem neuen Spiel. Zettel, Andenken, Punkte und Stufen bleiben. Bots ohne Schusswaffe holen sich eine aus der Safehouse-Kiste oder suchen sich eine.
 - Für jedes verbrauchte große Medikit (Wiederbeleben oder Selbstheilung) wird ein neues in einem Möbel irgendeines Hauses versteckt (mindestens 60 m vom Safehouse und 30 m von Spielern); ein schon durchsuchtes Möbel wird dadurch wieder durchsuchbar.
 

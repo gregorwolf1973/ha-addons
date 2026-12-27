@@ -1,5 +1,160 @@
 # Changelog
 
+## 0.99.430
+
+- **Neuer Auftrag in Kertsch:** Ein Marschflugkörper „Flamingo“ steht auf seiner Startrampe, der Feind greift an. Haltet ihn von der Rampe fern, bis die Flamingo abhebt. Raketen und Feinde direkt an der Rampe beschädigen sie.
+- **MG4:** leichter und ruhiger als das MG5, 5,56 mm, 100 Schuss im Gurt, mit Zieloptik.
+- **RGW 90:** neue Panzerabwehrwaffe der Bundeswehr. Sie ist etwas schneller nachgeladen als die Panzerfaust 3, fliegt weiter (500 m) und hat einen größeren Wirkradius. Gegen Panzer ist sie schwächer als die Panzerfaust, aber stärker als die RPG-7.
+- **Schüsse gehen durch Wände:** Munition ab 7,5 mm (PKM, MG3, MG5, G22, G28 und die 7,62-mm-MG der Fahrzeuge) durchschlägt Hauswände, auch im Haus. Maschinenkanonen durchschlagen auch Mauern. Nach spätestens drei Wänden ist Schluss, jede Wand kostet Wirkung. G95, AK-74 und MG4 bleiben in der Wand stecken.
+- **Munition aufheben:** Automatisch hebst du nur noch Munition auf, für die du eine Waffe hast.
+- **Soldaten:** Die Arme sind nicht mehr verdreht, die Flagge sitzt außen am Oberarm. Panzerfaust und RPG werden mit beiden Fäusten gehalten, die RPG liegt 5 cm weiter vorn.
+- **Seite N:** Die Raketen stecken gerade im Rucksack, die hellen Trageriemen sind jetzt braun.
+- **Ukrainische Soldaten:** Armbinde, Flaggen und Tarn sitzen wieder an der richtigen Stelle, vorher waren gelbe Flecken über die Ausrüstung verstreut.
+- Die Figurenwahl zeigt bei DE und N die neuen Soldaten.
+
+## 0.99.429
+
+- Beim Zielen liegt die Panzerfaust 3 cm tiefer auf der Schulter, die RPG 15 cm weiter vorn.
+
+## 0.99.428
+
+- **Panzerfaust und RPG** liegen beim Zielen auf der rechten Schulter, bei der Panzerfaust mit der Schulterstütze vorn an der Schulter. Die Hände bleiben nah am Körper, auch im Knien und Liegen.
+- **Seite N:** Die Strickmützen liegen am Kopf an und haben einen umgeschlagenen Rand. Die Helme sitzen 2 cm tiefer.
+- **USA:** Die Flaggen sitzen außen auf beiden Oberarmen, mit den Sternen nach vorn.
+- **Figurenwahl:** Der Reiter „BW“ heißt jetzt „DE“, Greta steht bei den Comic-Figuren.
+
+## 0.99.427
+
+- **Andere Länder spielen:** In der Figurenwahl gibt es neue Reiter für USA, GB, FR und PL, jeweils mit eigenem Tarnmuster und eigener Flagge an den Armen. Jeder wählt für sich, gemischte Trupps sind möglich. Alle vier kämpfen an der Seite der Bundeswehr.
+- **Verbündete Soldaten und Bots:** In der Verwaltung unter „Feindliche Soldaten“ stellst du ein, wer an deiner Seite kämpft: Bundeswehr, eines der vier Länder oder gemischt. Das ändert nur das Aussehen, Waffen und Stimmen bleiben gleich.
+
+## 0.99.426
+
+- **Neue Soldaten der Seite N:** fünf neue Figuren in grünem Digitaltarn, mit weißer Armbinde und dem „N“ an beiden Armen. Du erkennst sie an der Ausrüstung: Schützen mit Helm und Sturmhaube oder Brille, MG-Schütze mit großen Taschen, Scharfschütze mit Strickmütze, Panzerschütze mit sandfarbener Jacke und Raketentasche.
+- **Ukrainische Soldaten** tragen dieselbe neue Ausrüstung, mit eigenem Tarn, Flagge und gelber Armbinde.
+- In der Figurenwahl sind Helm und Weste der N-Soldaten nur zu sehen, wenn du sie angelegt hast, wie bei der Bundeswehr.
+- Soldaten beider Seiten, PKM und Scharfschützengewehr brauchen in der Entfernung viel weniger Rechenleistung.
+
+## 0.99.425
+
+- **Königsdorf hat verschiedene Wiesen:** hohes trockenes Gras auf den Weiden, gemischter Bewuchs an den Waldrändern, sattes Gras in den Senken und ungemähte Stellen an Wegen und Zäunen. Wie in Kertsch bieten hohe Stellen beiden Seiten gleich viel Deckung.
+
+## 0.99.424
+
+- **Kertsch hat verschiedene Wiesen:** An den Hängen steht trockenes hohes Gras, dazwischen wachsen niedrige Sträucher, bei den Gärten gemischter Bewuchs und auf Erde und Kies karges Gras. Die Flächen laufen zum Rand hin dünn aus. Der Boden ist in großen Zügen strohig statt überall sattgrün.
+- **Deckung im Gras:** Hohes Gras und Sträucher verbergen Liegende und Kniende, für beide Seiten gleich. Karges Gras verbirgt niemanden.
+- Das Schilf am See in Kertsch hatte bunte Rispen, jetzt ist es graubraun.
+
+## 0.99.423
+
+- **Über Zäune schwingen:** Niedrige Zäune nimmst du im Lauf: Hand auf die Oberkante, Beine seitlich hinüber. An hohen Zäunen stützt sich die Figur hoch und steigt ein Bein nach dem anderen hinüber, das dauert etwas länger. Mitspieler, Bots und Soldaten beider Seiten bewegen sich genauso.
+- **Beim Gehen bleibst du am Zaun stehen:** Hinüber geht es mit der Leertaste oder wenn du eine halbe Sekunde weiter dagegen läufst. Beim Rennen springst du von selbst.
+- **Aufstehen und Hinlegen aus der eigenen Sicht:** Die Waffe kippt zur Seite, die linke Hand stützt sich ab, und der Blick geht über das Knie nach oben oder unten. Loslaufen kannst du weiterhin sofort.
+- **Schweres Maschinengewehr:** Mit MG3, MG5 und PKM dauert Hinlegen und Aufstehen etwas länger. Die Figur hält auf dem Knie an und nimmt das MG dort auf.
+- Soldaten kommen schneller über Zäune als bisher.
+
+## 0.99.422
+
+- **Schüsse aus der Hüfte füllen den Trefferkreis:** Bisher sammelten sich die Treffer in der Mitte, am Rand kam fast nichts an. Jetzt verteilen sie sich über den ganzen Kreis. Im Mittel schießt du so genau wie vorher, der Kreis ist dafür etwas kleiner.
+- **Einschläge sitzen dort, wo wirklich getroffen wurde:** Einschussloch und Leuchtspur der eigenen Kugel lagen bisher immer genau in der Mitte des Ziels, auch beim Zielen durchs Visier. Der tatsächliche Treffer lag oft etwas daneben. Beides stimmt jetzt überein.
+
+## 0.99.421
+
+- **Panzerung immer im Blick:** Wer in einem gepanzerten Fahrzeug sitzt, sieht unten einen Balken mit der restlichen Panzerung in Prozent. Ab 60 % wird er gelb, ab 30 % rot.
+- **Angeschlagene Panzer rauchen:** Ab halber Panzerung steigt Rauch aus dem Motorraum, bei schwerem Schaden dichter und schwarz. Das gilt für eigene und feindliche Fahrzeuge.
+- **Lancet-Drohnen treffen immer das Dach:** Ein Treffer kostet den Leopard jetzt aus jeder Richtung 20 % Panzerung. Vorher waren es von vorn 3 %, von der Seite 20 % und von hinten 30 %. Fahrzeuge laufender Aufträge verlieren weiter nur 40 % davon.
+- Ein Fahrzeug, das in den Vorrat zurückgeht, kommt beim nächsten Mal wieder unbeschädigt.
+
+## 0.99.420
+
+- **Bundeswehrsoldaten neu gebaut:** Tobias, David, Miriam und Samira tragen jetzt Multitarn mit Helm, Weste, Koppel und halb vollem Rucksack.
+  - Die Hosenbeine sind über schwarzen, etwas staubigen Kampfstiefeln eingeschlagen.
+  - Die linke Hand liegt weit vorn am Gewehr, die rechte schließt sich um den Griff.
+  - Soldaten der KI tragen immer Helm und Weste. Bei Spielern sieht man weiter nur, was sie angelegt haben.
+  - Weiter weg zeigt das Spiel einfachere Figuren und ein einfacheres G95. Viele Soldaten auf einmal kosten dadurch weniger Leistung als vorher.
+- **ABC-Schutzmaske nach dem Vorbild der M2000:** Sie liegt flach am Gesicht an und verschwindet oben unter dem Helmrand.
+- **Mitspieler auf der Karte erkennen:**
+  - Jeder Mitspieler hat eine eigene Farbe, auf der Karte und am Namensschild. Auf der Karte stehen sein Name und seine Blickrichtung.
+  - Wer außerhalb des Ausschnitts ist, erscheint am Rand mit Name und Entfernung.
+  - Wer gerade spricht, bekommt einen pulsierenden Ring.
+  - Bots sind nur noch kleine blasse Punkte.
+- **Stimmen kommen aus der Richtung des Sprechenden:** Das gilt jetzt auch für den Funk. Von hinten klingt eine Stimme etwas dumpfer. Mit der Einstellung „Kopfhörer“ ist die Richtung am deutlichsten.
+- **Das Bild wackelt weniger:** Beim Laufen ist der Ausschlag halbiert, beim Gehen noch kleiner. Die Waffe ruckt nicht mehr bei jedem Schritt. In den Einstellungen gibt es dafür „Bild wackelt beim Laufen“ mit Aus, Leicht und Normal.
+- **Gefallene auf dem Bauch** liegen jetzt mit ihrer Ausrüstung auf derselben Höhe.
+
+## 0.99.419
+
+- **Sanitäter rufen:** Wer im Gefecht am Boden liegt, kann jetzt selbst einen Sanitäter rufen: Taste 6 oder der neue Knopf „Sanitäter rufen“.
+  - Er läuft zu Fuß von der eigenen Seite her los und ist nach etwa 30 Sekunden da, auch in Häusern. Im Bild steht, wie weit er noch weg ist.
+  - Er richtet dich in 4 Sekunden auf. Danach hast du die Hälfte deiner Gesundheit und behältst alles.
+  - Unterwegs kann er getroffen werden, dann kommt niemand mehr. Panzer zielen nicht auf ihn.
+  - Er kommt einmal pro Auftrag. Ohne laufende Aufträge und im Endkampf geht es nach 5 Minuten wieder.
+  - Solange er unterwegs ist, geht die Stellung nicht verloren.
+  - Man erkennt ihn an der weißen Armbinde und am Kreuz auf dem Rucksack.
+- **Fenster aus nächster Nähe einschießen:** Wer dicht vor einem Fenster stand, dessen Gewehrlauf ragte schon durch die Scheibe, und der Schuss ging am Glas vorbei. Jetzt zerbricht sie auch dann. Das gilt auch für Mitspieler, Bots und Soldaten.
+- **Das Bild wippt mit den Schritten:** Beim Rennen hebt und senkt sich das Bild leicht im Takt der Schritte, beim Gehen weniger. Beim Schleichen und beim Zielen bleibt es ruhig. Die Waffe bewegt sich jetzt im selben Takt.
+
+## 0.99.418
+
+- **Gespräche der Soldaten neu geschrieben und neu aufgenommen:** Sie klangen wie vorgelesen. Alle 28 Wortwechsel sind jetzt kürzer und knapper, auf Deutsch und Englisch.
+- **Unter Beschuss klingt anders als davor und danach:**
+  - Geschrien und rau wird nur, solange um dich herum wirklich geschossen wird. Vorher reichte es, dass ein Feind in der Nähe war.
+  - Ist ein Feind nah und noch kein Schuss gefallen, reden sie gepresst und halblaut.
+  - Nach dem letzten Schuss ist es erst still, dann reden sie einmal über das Gefecht.
+  - In Ruhe halb geflüstert wie bisher. Fällt dabei ein Schuss, bricht das Gespräch ab.
+- **Die Rufe passen zu dem, was geschieht:** „Magazin leer!“ ruft nur, wer gerade nachlädt. Wer „Ladehemmung!“ ruft, duckt sich und schießt ein paar Sekunden nicht. Über kalte Füße klagen sie nur im Winter-Gebiet.
+- **Beschuss durch Feinde, die man noch nicht sieht:**
+  - Der erste Feuerstoß auf dich geht immer knapp vorbei. Danach treffen sie innerhalb von 3 Sekunden immer besser. Warst du kurz in Deckung, beginnt es von vorn. Das gilt für Gewehr, MG, Scharfschützen und die Bordwaffen der Panzer.
+  - Wer außerhalb deines Blickfelds steht, trifft nur ein Drittel so oft.
+  - Der rote Rahmen und der rote Bogen erscheinen schon beim ersten Schuss auf dich, nicht erst beim Treffer.
+  - Bei Scharfschützen blitzt 1,5 Sekunden vor dem ersten Schuss das Zielfernrohr auf.
+- **Am Boden:** Der Knopf „Im Safehouse neu versuchen“ (Taste N) ist sofort da. Wer ihn nicht drückt, wartet ohne Zeitgrenze auf Hilfe; vorher kam nach einer Minute ein Bot dazwischen oder die Stellung war verloren.
+  - Verloren ist die Stellung erst, wenn eine Minute lang niemand mehr steht, auch kein Bot. Die Restzeit steht im Bild.
+  - Im Bild steht auch, ob gerade jemand ein großes Medikit für dich hat.
+- **Nachschub (Taste 6):** Der Trupp bringt jetzt auch große Medikits. Jede Füllung ergänzt bis auf 4 Stück. Bots ohne Medikit nehmen sich an der Kiste eines, damit sie wiederbeleben können.
+- **Heller Kreis beim Blick zur Sonne behoben:** Die runden Linsenflecken, die dabei durch die Bildmitte wanderten, sind weg. Unter Beschuss und beim Zielen ist die Bildmitte auch nicht mehr in einem Oval heller als der Rest.
+- **G95 mit zwei Visieren:** Unter dem Rotpunktvisier sitzt jetzt das 4-fache Zielfernrohr. Rechte Maustaste zielt wie bisher durch das obere Visier. Mausrad hoch wechselt zum Zielfernrohr, Mausrad runter zurück. Auf dem Tablet schaltet der Knopf 🔭 um.
+- **Trefferkreis statt Fadenkreuz:** Aus der Hüfte zeigt ein feiner, ruhiger Kreis, wohin die Schüsse gehen können. Alle Treffer liegen darin. Beim Laufen wird er größer, im Knien und Liegen kleiner.
+- **Drohnen als Nachschub:** Der Nachschubtrupp (Taste 6) und die Kisten der Stützpunkte füllen auch die Drohnen auf.
+- **T-80 gegen einen einzelnen Soldaten:** Auf jemanden, der allein und im Freien zu Fuß unterwegs ist, schießt er nur noch mit dem Bord-MG. Die Kanone bleibt für Gruppen, Häuser und Fahrzeuge.
+- **Ausbildung:**
+  - Im Fenster jedes Ausbilders und oben im Esc-Menü lässt sich der Kurs wechseln und die Ausbildung verlassen. Im Esc-Menü lässt sich auch die laufende Übung beenden.
+  - Brandl gibt dir zu Beginn einer Übung die Waffe, die du dafür brauchst.
+  - Das Scharfschützengewehr heißt jetzt überall G22, damit man es nicht mit dem G28 verwechselt.
+- **Transporter-Wrack:** Beim ausgebrannten Transporter fehlten die Säulen zwischen den Fenstern, das Dach schwebte. Auch andere Autos behalten jetzt ihre Säulen.
+- **Rathausplatz bei Nacht:** Die hellen Bodenplatten leuchteten von selbst. Jetzt sind sie nachts so dunkel wie ihre Umgebung. Werbung und Schilder leuchten nachts ebenfalls weniger.
+
+## 0.99.417
+
+- **Laden unter Windows:** Der Start sollte dort deutlich kürzer dauern. Das Spiel wartete am Ende bis zu 48 Sekunden auf Fensterscheiben, die auch später fertig werden dürfen, und bereitete rund 100 Oberflächen einzeln nacheinander vor statt gemeinsam.
+- **Der Ladebalken bleibt nicht mehr stehen:** Er läuft nach der verbleibenden Zeit und passt sich an, wenn der Rechner länger braucht. Darunter steht, was gerade geschieht. Unter Windows rechnet er von Anfang an mit längeren Zeiten.
+- **Tablet und Handy: „Automatisch“ jetzt ohne Schatten**, so wie „Niedrig“ und „Mittel“. Zwischen diesen drei Stufen kann man im laufenden Spiel wechseln, ohne neu zu laden.
+- **Häuser stürmen:** Die Trupps kommen jetzt fast immer an der Tür an. Vorher blieben sie öfter an Zäunen und Wracks hängen und brachen ab, vor allem in Kertsch.
+  - Sie gehen um Wracks und Zäune herum und sammeln sich nur dort, wo ein Weg zur Tür führt.
+  - Steht ein feindlicher Panzer am Haus, wird es nicht gestürmt. Kommt er später, bricht der Trupp nach 45 Sekunden ab.
+  - Angreifende Trupps suchen nur noch Deckung, die auf ihrem Weg liegt, und laufen dafür nicht mehr zurück.
+
+## 0.99.416
+
+- **Grafikstufe „Mittel“ für Tablet und Handy neu eingestellt:** Dort bringt sie jetzt nur noch mehr Sichtweite (400 statt 260 Meter), ohne Schatten und ohne Nachbearbeitung. Auf dem PC bleibt „Mittel“, wie es war.
+  - Der Wechsel zwischen „Niedrig“ und „Mittel“ geht im laufenden Spiel ohne Stillstand. Stufen mit Schatten („Hoch“, „Automatisch“) gelten auf dem Tablet erst nach dem Neuladen, das Spiel fragt vorher.
+- **Rückfall, wenn die Grafik zu viel wird:** Verliert das Tablet während des Spiels die Grafik, erscheint ein Hinweis statt eines schwarzen Bildes. Das Spiel stellt sich auf „Niedrig“ und lädt neu.
+- Englische Fassung: Die Grafikstufen heißen jetzt „Low“, „Medium“ und „High“.
+
+## 0.99.415
+
+- **Kein Fahrzeug fährt mehr durch ein anderes:** Das gilt für Polizei, Feuerwehr, Unimog, Munitionslaster, Panzerkolonnen, Autos der Bewohner, den Stützpunkt, die Panzer an den Posten, den Evakuierungsbus und für selbst gefahrene Fahrzeuge.
+  - Steht etwas im Weg, weichen sie aus, warten, setzen zurück oder fahren außen herum. Leere Autos und Wracks drücken sie sichtbar zur Seite. Ist die Straße ganz versperrt, bleiben sie stehen.
+  - Steht ein Panzer vor einem besetzten Auto, steigen die Insassen aus und laufen weg.
+  - Neue Kolonnen und Polizeisperren stellen sich nicht mehr in ein Fahrzeug, das schon dort steht.
+  - Muss eine Kolonne einem Hindernis ausweichen, wendet die Spitze nicht mehr durch die eigenen Nachfolger.
+  - Die Panzerhaubitzen fahren mit festem Abstand und auf dem kürzeren Weg in ihr Versteck.
+- **Genauer zielen auf dem Tablet:** Langsames Ziehen auf der rechten Seite dreht den Blick jetzt viermal feiner. Nur ein schneller Wisch dreht weit. Wem es zu langsam ist: Menü, „Maus-/Wisch-Empfindlichkeit“.
+- **Die Abfangdrohne gibt es nicht mehr**, auch nicht als Knopf, Taste J oder im Testmenü.
+- **Das Fadenkreuz aus der Hüfte wandert ein Drittel langsamer.**
+- **Die Hochbeete auf den Straßen von Geretsried sind weg.** Am Marktplatz und am Rathaus stehen sie weiter am Gehwegrand.
+- Umgefahrene Straßenschilder, Bänke und Laternen stehen nach diesem Update einmal wieder, danach bleiben Schäden wie gewohnt erhalten.
+
 ## 0.99.414
 
 - **Das ABC-Abzeichen bringt jetzt etwas:** Wird dein Fahrzeug zerstört, verlierst du 25–30 % weniger Lebenspunkte. Dasselbe gilt für Feuer aus Molotowcocktails.
